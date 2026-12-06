@@ -1,0 +1,16 @@
+{
+  "name": "@nbrain-studio/clinical-lab-loinc",
+  "version": "1.0.0",
+  "description": "Zero-dependency LOINC SI<->Conventional lab converter, 2021 CKD-EPI eGFR & CAP critical panic triage SDK",
+  "main": "js/nbrain-clinical-lab.js",
+  "types": "js/nbrain-clinical-lab.d.ts",
+  "scripts": {
+    "test": "node tests/test_js_parity.js"
+  },
+  "license": "MIT",
+  "author": "Eng. Nadeem Mohamed Badr El-Din <hi@nadeembadr.com> (https://nadeembadr.com)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NBrain-Studio/nbrain-clinical-lab-loinc.git"
+  }
+}
